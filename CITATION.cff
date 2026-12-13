@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this software when referencing the computational methods or synthetic examples."
 type: software
+license: MIT
 title: "ControlAware-GeneML"
 authors:
   - family-names: Gadia

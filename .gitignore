@@ -4,6 +4,7 @@
 !/.gitattributes
 !/.python-version
 !/README.md
+!/LICENSE
 !/CITATION.cff
 !/requirements.txt
 !/requirements-lock.txt

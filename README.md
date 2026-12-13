@@ -3,6 +3,8 @@
   <img alt="ControlAware-GeneML · Two control groups. One shared threshold." src="assets/helix.svg" width="100%">
 </picture>
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-0d9488.svg)](LICENSE)
+
 
 **ControlAware-GeneML** is a Python framework for studying how the choice of control tissue affects gene selection. It asks whether the same features can distinguish a target group from two reference groups when both must use the same decision threshold.
 
@@ -84,4 +86,8 @@ All **276 numerical records** matched across these two runs. Each timing is one 
 
 The motivating application is colorectal tissue classification. All examples use generated arrays. The public runner accepts no external datasets. Its tests establish numerical behavior on fixtures. They cannot establish a useful biomarker, superiority over another method, biological causation or clinical safety.
 
-No human-derived datasets, trained models or patient-level outputs are distributed. No software license has been selected.
+No human-derived datasets, trained models or patient-level outputs are distributed.
+
+## License
+
+The published software and associated documentation are licensed under the [MIT License](LICENSE). This license does not grant rights to external datasets, third-party materials or private research records.
