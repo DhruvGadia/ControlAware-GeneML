@@ -1,0 +1,5 @@
+# CPython 3.12, x86-64. Only wheels are needed.
+-r requirements.txt
+python-dateutil==2.9.0.post0
+six==1.17.0
+tzdata==2025.2 ; sys_platform == "win32"

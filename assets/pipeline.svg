@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+<title id="title">Feature selection, shared classifier and independent threshold calibration</title>
+<desc id="desc">Training groups feed the selectors in parallel. A weighted ridge model is fitted to each panel, then frozen. Separate calibration rows set one cutoff. A third set of rows is scored after all calibration is sealed.</desc>
+<defs>
+<style>
+text{font-family:Inter,'Segoe UI',Arial,sans-serif;fill:#f1f9fc;font-size:23px;font-weight:600}
+.label{font-family:'SFMono-Regular',Consolas,monospace;fill:#61e5c5;font-size:17px;letter-spacing:2px}
+.body{font-size:20px;font-weight:400;fill:#b3cbd4}
+.cyan{fill:#9ceafa}
+</style>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#86dded" stroke-width="1.6"/></marker>
+</defs>
+<rect width="1200" height="420" rx="20" fill="#101a22"/>
+<path d="M634 22V398 M918 22V398" stroke="#395363" stroke-width="1.4" stroke-dasharray="4 7"/>
+<text class="label" x="36" y="47">01   FIT</text>
+<text class="label" x="667" y="47">02   CALIBRATE</text>
+<text class="label" x="949" y="47">03   EVALUATE</text>
+<g fill="#152732" stroke="#34535f" stroke-width="1.4">
+ <rect x="32" y="77" width="226" height="95" rx="11"/>
+ <rect x="32" y="199" width="226" height="174" rx="11"/>
+ <rect x="344" y="199" width="246" height="174" rx="11"/>
+ <rect x="665" y="77" width="222" height="95" rx="11"/>
+ <rect x="665" y="235" width="222" height="104" rx="11" stroke="#49c5b1"/>
+ <rect x="947" y="77" width="222" height="95" rx="11"/>
+ <rect x="947" y="235" width="222" height="104" rx="11" stroke="#49c5b1"/>
+</g>
+<g fill="none" stroke="#86dded" stroke-width="2.4" marker-end="url(#arr)">
+ <path d="M145 172V194"/><path d="M258 287H338"/>
+ <path d="M590 287H659"/><path d="M887 287H941"/>
+ <path d="M776 172V229"/><path d="M1058 172V229"/>
+</g>
+<g text-anchor="middle">
+ <text x="145" y="114">Training rows</text>
+ <text x="145" y="146" class="body">T  +  H  +  A</text>
+ <text x="145" y="239" class="cyan">Rank features</text>
+ <text x="145" y="274" class="body">M2  /  Reversed</text>
+ <text x="145" y="305" class="body">M1  /  Baselines</text>
+ <text x="145" y="346" class="label">IN PARALLEL</text>
+ <text x="467" y="239" class="cyan">Fit each panel</text>
+ <text x="467" y="274" class="body">10 features</text>
+ <text x="467" y="305" class="body">Weighted ridge</text>
+ <text x="467" y="346" class="label">FREEZE MODELS</text>
+ <text x="776" y="114">Reserved T</text>
+ <text x="776" y="146" class="body">20 rows</text>
+ <text x="776" y="278" class="cyan">Set one cutoff</text>
+ <text x="776" y="311" class="body">3rd lowest score</text>
+ <text x="1058" y="114">Held-out rows</text>
+ <text x="1058" y="146" class="body">T  +  H  +  A</text>
+ <text x="1058" y="278" class="cyan">Compare calls</text>
+ <text x="1058" y="311" class="body">Paired by group</text>
+</g>
+</svg>
