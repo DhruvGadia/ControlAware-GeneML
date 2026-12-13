@@ -10,6 +10,8 @@
 
 **Research status** · Synthetic demonstrations and software verification only. Biological and clinical validation have not been performed.
 
+**[Read the complete project guide](docs/ControlAware-GeneML_Project_Guide.pdf)** · PDF · 16 pages
+
 [Methods](docs/methods.md) · [Benchmark](docs/verification.md) · [Test workflow](.github/workflows/tests.yml) · [Citation](CITATION.cff)
 
 ## Try it in one minute
